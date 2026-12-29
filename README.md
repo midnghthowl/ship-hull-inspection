@@ -1,1 +1,1 @@
-# semantic-segmentation-inspection
+# Semantic Segmentation for Ship Hull Inspection
